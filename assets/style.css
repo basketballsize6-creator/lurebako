@@ -175,3 +175,16 @@ a.rank-link.sub{border-color:var(--line);color:var(--txt);background:var(--panel
 .my-badge:disabled{opacity:.55;cursor:wait}
 .my-note{font-size:11.5px;color:var(--sub);margin-top:14px;line-height:1.6}
 .empty a{color:var(--acc)}
+.ft-links{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}
+.ft-links a{border:1px solid var(--line);background:var(--panel);border-radius:999px;padding:7px 13px;font-size:13px;color:var(--txt)}
+.guide{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:28px}
+.guide h2{font-size:18px;margin-bottom:10px}
+.guide h3{font-size:15px;margin:16px 0 6px;color:var(--acc)}
+.guide p{font-size:14px;line-height:1.85;margin-bottom:10px}
+.guide p:last-child{margin-bottom:0}
+.cat-intro{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px 18px;margin-bottom:16px}
+.cat-intro p{font-size:14px;line-height:1.85}
+.doc h2{font-size:17px;margin:24px 0 8px}
+.doc p,.doc li{font-size:14px;line-height:1.85}
+.doc ul{margin:6px 0 10px 20px}
+.doc a{color:var(--acc);text-decoration:underline}

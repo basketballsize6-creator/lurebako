@@ -10,7 +10,7 @@ header.site{position:sticky;top:0;z-index:10;background:rgba(11,18,12,.92);backd
 .logo-img{width:36px;height:36px;border-radius:9px}
 .hd-tag{font-size:11px;color:var(--sub)}
 main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}
-.hero{padding:22px 4px 8px}
+.hero{padding:4px 4px 2px}
 .hero h1{font-size:14px;line-height:1.5}
 .hero p{color:var(--sub);font-size:14px;margin-top:8px;max-width:640px}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 2px}

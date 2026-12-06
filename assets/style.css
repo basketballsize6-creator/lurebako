@@ -11,8 +11,8 @@ header.site{position:sticky;top:0;z-index:10;background:rgba(11,18,12,.92);backd
 .hd-tag{font-size:11px;color:var(--sub)}
 main{max-width:1080px;margin:0 auto;padding:18px 16px 40px}
 .hero{padding:22px 4px 8px}
-.top-banner{width:100%;height:auto;display:block;border-radius:14px;margin:0 0 4px}
-.hero h1{font-size:26px;line-height:1.35}
+.logo-banner{height:42px;width:auto;display:block;border-radius:8px}
+.hero h1{font-size:18px;line-height:1.4}
 .hero p{color:var(--sub);font-size:14px;margin-top:8px;max-width:640px}
 .pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0 2px}
 .pick.pick3{grid-template-columns:repeat(3,1fr)}

@@ -1,6 +1,6 @@
 
 (function(){
-  var GA_ID = "";
+  var GA_ID = "G-C2TPN9FKFF";
   window.dataLayer = window.dataLayer || [];
   function gtag(){ window.dataLayer.push(arguments); }
   window.gtag = window.gtag || gtag;
